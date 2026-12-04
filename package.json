@@ -1,0 +1,16 @@
+{
+  "name": "playwright-ci-quality-gates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reference 4-layer CI/CD quality gate architecture with Playwright, TypeScript, and GitHub Actions",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:api": "playwright test tests/api",
+    "test:e2e": "playwright test tests/e2e",
+    "test:all": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "typescript": "^5.7.0"
+  }
+}
